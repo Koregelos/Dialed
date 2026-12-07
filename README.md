@@ -6,13 +6,14 @@ Dialed adds a **TRAINER** menu to the game so you can practice the things freepl
 
 ## Download
 
-**[Download Dialed-Setup-1.0.exe from the latest release](https://github.com/Koregelos/Dialed/releases/latest)**
+**[Download the latest Dialed installer from the latest release](https://github.com/Koregelos/Dialed/releases/latest)**
 
-## What's in V1.0
+## What's in V1.1
 
 - **TRAINER menu** right on the main menu (above PLAY), or press **F2** anywhere, including in freeplay.
 - **Shooting Practice**: difficulty from Easy to Pro, with an optional bot defender from Gold 2 up to SSL.
-- **1v1 vs bots**: play offline against some of the strongest community bots.
+- **Double Tap drill** (new in 1.1): start in the air with the ball flying fast and imperfect setups, then hit it off the backboard and finish.
+- **Match vs Bots** (new in 1.1): pick your matchup, from 1v1 up to 4v4, with teammates and opponents at the ranks you choose.
 - **One-click launcher**: **TRAIN** starts the game in training mode, **PLAY ONLINE** goes back to the normal game.
 
 ## Requirements
@@ -22,7 +23,7 @@ Dialed adds a **TRAINER** menu to the game so you can practice the things freepl
 
 ## Install
 
-1. Download `Dialed-Setup-1.0.exe` from the [release page](https://github.com/Koregelos/Dialed/releases/latest).
+1. Download the latest `Dialed-Setup` installer from the [release page](https://github.com/Koregelos/Dialed/releases/latest).
 2. Run it. Windows may say **"Windows protected your PC"** because Dialed isn't code-signed yet. Click **More info**, then **Run anyway**.
 3. Open **Dialed** from the desktop or Start menu and click **TRAIN**. The game opens once and closes (Epic signing you in), then opens again in training mode.
 4. On the main menu click **TRAINER**, or press **F2**.
